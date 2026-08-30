@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://mandate-court.vercel.app/docs",
+      "supports": ["C1", "C2"],
+      "note": "Mandate Court protocol documentation"
+    }
+  ]
+}

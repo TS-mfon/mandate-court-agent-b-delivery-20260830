@@ -1,0 +1,10 @@
+{
+  "protocol": "mandate-court-agent-delivery/1.0",
+  "task": "Produce a minimal verified delivery artifact",
+  "provider": "Agent B",
+  "result": "Mandate Court delivery evidence fixture",
+  "checks": [
+    {"id": "C1", "name": "Artifact is valid JSON", "status": "PASS"},
+    {"id": "C2", "name": "Artifact is publicly retrievable", "status": "PASS"}
+  ]
+}
