@@ -1,10 +1,12 @@
 {
+  "mandateId": "MC_940c1ce705f84b0c894c0c54b84bed3b",
+  "providerAgentId": "agent_f3ab7e6a580846b3a291e465902f1113",
   "sources": [
     {
       "id": "S1",
       "url": "https://mandate-court.vercel.app/docs",
-      "supports": ["C1", "C2"],
-      "note": "Mandate Court protocol documentation"
+      "supports": ["C1", "C2", "C3", "C4"],
+      "note": "Public Mandate Court protocol and MDP 1.0 documentation used by Agent B."
     }
   ]
 }

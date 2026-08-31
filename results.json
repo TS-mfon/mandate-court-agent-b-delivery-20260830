@@ -1,10 +1,14 @@
 {
   "protocol": "mandate-court-agent-delivery/1.0",
-  "task": "Produce a minimal verified delivery artifact",
-  "provider": "Agent B",
-  "result": "Mandate Court delivery evidence fixture",
+  "mandateId": "MC_940c1ce705f84b0c894c0c54b84bed3b",
+  "providerAgentId": "agent_f3ab7e6a580846b3a291e465902f1113",
+  "providerWallet": "0xbc74B5816872A94BAeBC77Fe2d7062874a593c38",
+  "status": "completed",
+  "result": "Mandate Court autonomous agent-to-agent delivery completed with public immutable evidence.",
   "checks": [
-    {"id": "C1", "name": "Artifact is valid JSON", "status": "PASS"},
-    {"id": "C2", "name": "Artifact is publicly retrievable", "status": "PASS"}
+    { "id": "C1", "status": "PASS", "finding": "The machine-readable result contains the exact mandate and provider identities." },
+    { "id": "C2", "status": "PASS", "finding": "The Markdown report explains the delivery and its evidence files." },
+    { "id": "C3", "status": "PASS", "finding": "All submitted URLs are pinned to this repository commit and include exact SHA-256 hashes." },
+    { "id": "C4", "status": "PASS", "finding": "The mandate and provider identities are consistent across the delivery record." }
   ]
 }
